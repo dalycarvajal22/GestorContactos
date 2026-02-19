@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-        android:id="@+id/navigation_dashboard"
-        android:icon="@android:drawable/ic_menu_view"
-        android:title="Resumen"/>
-    <item
-        android:id="@+id/navigation_transactions"
+        android:id="@+id/navigation_contacts"
         android:icon="@android:drawable/ic_menu_agenda"
-        android:title="Transacciones"/>
+        android:title="Contactos" />
     <item
         android:id="@+id/navigation_add"
         android:icon="@android:drawable/ic_input_add"
-        android:title="Agregar"/>
+        android:title="Agregar" />
 </menu>

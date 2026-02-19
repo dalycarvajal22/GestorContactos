@@ -12,85 +12,63 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Tipo de Transacción"
-            android:textStyle="bold"
-            android:layout_marginTop="16dp"/>
-
-        <Spinner
-            android:id="@+id/spinner_type"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Monto"
+            android:text="Nombre completo *"
             android:textStyle="bold"
             android:layout_marginTop="16dp"/>
 
         <EditText
-            android:id="@+id/edit_amount"
+            android:id="@+id/edit_full_name"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:inputType="numberDecimal"
-            android:hint="Ingrese el monto"/>
+            android:hint="Ingrese nombre completo"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Categoría"
-            android:textStyle="bold"
-            android:layout_marginTop="16dp"/>
-
-        <Spinner
-            android:id="@+id/spinner_category"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Descripción"
+            android:text="Número telefónico *"
             android:textStyle="bold"
             android:layout_marginTop="16dp"/>
 
         <EditText
-            android:id="@+id/edit_description"
+            android:id="@+id/edit_phone"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Descripción opcional"/>
+            android:hint="Ingrese número telefónico"
+            android:inputType="phone"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Fecha"
+            android:text="Email (opcional)"
             android:textStyle="bold"
             android:layout_marginTop="16dp"/>
 
-        <Button
-            android:id="@+id/button_select_date"
-            android:layout_width="wrap_content"
+        <EditText
+            android:id="@+id/edit_email"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Seleccionar Fecha"/>
+            android:hint="Ingrese email"
+            android:inputType="textEmailAddress"/>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Método de Pago"
+            android:text="Empresa/Institución (opcional)"
             android:textStyle="bold"
             android:layout_marginTop="16dp"/>
 
-        <Spinner
-            android:id="@+id/spinner_payment_method"
+        <EditText
+            android:id="@+id/edit_company"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content"
+            android:hint="Ingrese empresa"/>
 
         <Button
-            android:id="@+id/button_save"
+            android:id="@+id/btn_save"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
-            android:text="Guardar"/>
+            android:text="Guardar Contacto"/>
 
     </LinearLayout>
 

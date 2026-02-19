@@ -11,7 +11,7 @@
         android:layout_height="?attr/actionBarSize"
         android:background="?attr/colorPrimary"
         app:layout_constraintTop_toTopOf="parent"
-        app:title="MoneyTracker"
+        app:title="Gestor de Contactos"
         app:titleTextColor="@android:color/white"/>
 
     <FrameLayout
